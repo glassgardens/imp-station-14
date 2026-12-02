@@ -15,34 +15,34 @@ public sealed class ScrollbarSheetlet : Sheetlet<PalettedStylesheet>
         // TODO: hardcoded colors!!!
         var vScrollBarGrabberNormal = new StyleBoxFlat
         {
-            BackgroundColor = Color.Gray.WithAlpha(0.35f), ContentMarginLeftOverride = DefaultGrabberSize,
+            BackgroundColor = sheet.PrimaryPalette.BackgroundDark.WithAlpha(0.35f), ContentMarginLeftOverride = DefaultGrabberSize,
             ContentMarginTopOverride = DefaultGrabberSize,
         };
         var vScrollBarGrabberHover = new StyleBoxFlat
         {
-            BackgroundColor = new Color(140, 140, 140).WithAlpha(0.35f), ContentMarginLeftOverride = DefaultGrabberSize,
+            BackgroundColor = sheet.PrimaryPalette.Background.WithAlpha(0.35f), ContentMarginLeftOverride = DefaultGrabberSize,
             ContentMarginTopOverride = DefaultGrabberSize,
         };
 
         var vScrollBarGrabberGrabbed = new StyleBoxFlat
         {
-            BackgroundColor = new Color(160, 160, 160).WithAlpha(0.35f), ContentMarginLeftOverride = DefaultGrabberSize,
+            BackgroundColor = sheet.PrimaryPalette.BackgroundLight.WithAlpha(0.35f), ContentMarginLeftOverride = DefaultGrabberSize,
             ContentMarginTopOverride = DefaultGrabberSize,
         };
 
         var hScrollBarGrabberNormal = new StyleBoxFlat
         {
-            BackgroundColor = Color.Gray.WithAlpha(0.35f), ContentMarginTopOverride = DefaultGrabberSize,
+            BackgroundColor = sheet.PrimaryPalette.BackgroundDark.WithAlpha(0.35f), ContentMarginTopOverride = DefaultGrabberSize,
         };
 
         var hScrollBarGrabberHover = new StyleBoxFlat
         {
-            BackgroundColor = new Color(140, 140, 140).WithAlpha(0.35f), ContentMarginTopOverride = DefaultGrabberSize,
+            BackgroundColor = sheet.PrimaryPalette.Background.WithAlpha(0.35f), ContentMarginTopOverride = DefaultGrabberSize,
         };
 
         var hScrollBarGrabberGrabbed = new StyleBoxFlat
         {
-            BackgroundColor = new Color(160, 160, 160).WithAlpha(0.35f), ContentMarginTopOverride = DefaultGrabberSize,
+            BackgroundColor = sheet.PrimaryPalette.BackgroundDark.WithAlpha(0.35f), ContentMarginTopOverride = DefaultGrabberSize,
         };
 
         return
