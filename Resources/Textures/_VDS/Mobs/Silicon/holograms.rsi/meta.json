@@ -1,0 +1,50 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Angel, watcher, and imp sprites by gardens. Scary, Earth, Smiley, and Jellyfish sprites by dragonmagus (Github)",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "rook"
+        },
+        {
+            "name": "comic"
+        },
+        {
+            "name": "flow"
+        },
+        {
+            "name": "watcher"
+        },
+        {
+            "name": "imp"
+        },
+        {
+            "name": "earth"
+        },
+        {
+            "name": "jellyfish"
+        },
+        {
+            "name": "face-dreamey"
+        },
+        {
+            "name": "face-frowney"
+        },
+        {
+            "name": "face-neutral"
+        },
+        {
+            "name": "face-smiley"
+        },
+        {
+            "name": "face-sobbey"
+        },
+        {
+            "name": "face-starey"
+        }
+    ]
+}

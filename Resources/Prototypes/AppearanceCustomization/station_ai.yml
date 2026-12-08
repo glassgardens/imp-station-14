@@ -25,6 +25,21 @@
   - StationAiHologramCat
   - StationAiHologramDog
   - StationAiHologramBee #imp
+  - StationAiHologramEarth #vds
+  - StationAiHologramJellyfish #vds
+  - StationAiHologramWatcher #vds
+  - StationAiHologramImp #vds
+  - StationAiHologramFlow #vds
+  - StationAiHologramRook #vds
+  - StationAiHologramComic #vds
+  #vds - keep these at the bottom of the list
+  - StationAiHologramFaceDreamey
+  - StationAiHologramFaceFrowney
+  - StationAiHologramFaceNeutral
+  - StationAiHologramFaceSmiley
+  - StationAiHologramFaceSobbey
+  - StationAiHologramFaceStarey
+
 
 # Iconography
 - type: stationAiCustomization

@@ -1,0 +1,126 @@
+- type: stationAiCustomization
+  id: StationAiHologramWatcher
+  name: station-ai-hologram-watcher
+  previewKey: Hologram
+  layerData:
+    Hologram:
+      sprite: _VDS/Mobs/Silicon/holograms.rsi
+      state: watcher
+
+- type: stationAiCustomization
+  id: StationAiHologramImp
+  name: station-ai-hologram-imp
+  previewKey: Hologram
+  layerData:
+    Hologram:
+      sprite: _VDS/Mobs/Silicon/holograms.rsi
+      state: imp
+
+- type: stationAiCustomization
+  id: StationAiHologramEarth
+  name: station-ai-hologram-earth
+  previewKey: Hologram
+  layerData:
+    Hologram:
+      sprite: _VDS/Mobs/Silicon/holograms.rsi
+      state: earth
+
+- type: stationAiCustomization
+  id: StationAiHologramMagister
+  name: station-ai-hologram-magister
+  previewKey: Hologram
+  layerData:
+    Hologram:
+      sprite: _VDS/Mobs/Silicon/holograms.rsi
+      state: magister
+
+- type: stationAiCustomization
+  id: StationAiHologramJellyfish
+  name: station-ai-hologram-jellyfish
+  previewKey: Hologram
+  layerData:
+    Hologram:
+      sprite: _VDS/Mobs/Silicon/holograms.rsi
+      state: jellyfish
+
+- type: stationAiCustomization
+  id: StationAiHologramFlow
+  name: station-ai-hologram-flow
+  previewKey: Hologram
+  layerData:
+    Hologram:
+      sprite: _VDS/Mobs/Silicon/holograms.rsi
+      state: flow
+
+- type: stationAiCustomization
+  id: StationAiHologramRook
+  name: station-ai-hologram-rook
+  previewKey: Hologram
+  layerData:
+    Hologram:
+      sprite: _VDS/Mobs/Silicon/holograms.rsi
+      state: rook
+
+- type: stationAiCustomization
+  id: StationAiHologramComic
+  name: station-ai-hologram-comic
+  previewKey: Hologram
+  layerData:
+    Hologram:
+      sprite: _VDS/Mobs/Silicon/holograms.rsi
+      state: comic
+
+#EXPRESSIONS
+- type: stationAiCustomization
+  id: StationAiHologramFaceDreamey
+  name: station-ai-hologram-face-dreamey
+  previewKey: Hologram
+  layerData:
+    Hologram:
+      sprite: _VDS/Mobs/Silicon/holograms.rsi
+      state: face-dreamey
+
+- type: stationAiCustomization
+  id: StationAiHologramFaceSobbey
+  name: station-ai-hologram-face-sobbey
+  previewKey: Hologram
+  layerData:
+    Hologram:
+      sprite: _VDS/Mobs/Silicon/holograms.rsi
+      state: face-sobbey
+
+- type: stationAiCustomization
+  id: StationAiHologramFaceStarey
+  name: station-ai-hologram-face-starey
+  previewKey: Hologram
+  layerData:
+    Hologram:
+      sprite: _VDS/Mobs/Silicon/holograms.rsi
+      state: face-starey
+
+- type: stationAiCustomization
+  id: StationAiHologramFaceNeutral
+  name: station-ai-hologram-face-neutral
+  previewKey: Hologram
+  layerData:
+    Hologram:
+      sprite: _VDS/Mobs/Silicon/holograms.rsi
+      state: face-neutral
+
+- type: stationAiCustomization
+  id: StationAiHologramFaceFrowney
+  name: station-ai-hologram-face-frowney
+  previewKey: Hologram
+  layerData:
+    Hologram:
+      sprite: _VDS/Mobs/Silicon/holograms.rsi
+      state: face-frowney
+
+- type: stationAiCustomization
+  id: StationAiHologramFaceSmiley
+  name: station-ai-hologram-face-smiley
+  previewKey: Hologram
+  layerData:
+    Hologram:
+      sprite: _VDS/Mobs/Silicon/holograms.rsi
+      state: face-smiley

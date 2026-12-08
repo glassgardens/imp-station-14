@@ -1,0 +1,13 @@
+station-ai-hologram-earth = Blue marble
+station-ai-hologram-jellyfish = Jellyfish
+station-ai-hologram-watcher = Watcher
+station-ai-hologram-imp = Imp
+station-ai-hologram-flow = Flow
+station-ai-hologram-rook = Rook
+station-ai-hologram-comic = Comic
+station-ai-hologram-face-neutral = Neutral
+station-ai-hologram-face-smiley = Smiley
+station-ai-hologram-face-frowney = Frowney
+station-ai-hologram-face-sobbey = Sobbey
+station-ai-hologram-face-starey = Starey
+station-ai-hologram-face-dreamey = Dreamey
