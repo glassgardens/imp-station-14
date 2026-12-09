@@ -1,7 +1,7 @@
 - type: gameMap
   id: Refsdal
   mapName: 'Refsdal'
-  mapPath: /Maps/_VDS/refsdal.yml
+  mapPath: /Maps/_VDS/refsdal2.yml
   minPlayers: 0
   maxPlayers: 16
   stations:
