@@ -6,7 +6,7 @@ public sealed partial class CCVars
 {
     /// <summary>Opacity of TGStation shadows, from 0 to 1.</summary>
     public static readonly CVarDef<float> TgAoOpacity =
-        CVarDef.Create("qb.ao.opacity", 0.85f, CVar.CLIENTONLY | CVar.ARCHIVE);
+        CVarDef.Create("qb.ao.opacity", 0.75f, CVar.CLIENTONLY | CVar.ARCHIVE); // vds - 0.75 from 0.85
 
     /// <summary>Blur radius multiplier, from 0.5 to 2.</summary>
     public static readonly CVarDef<float> TgAoSoftness =
