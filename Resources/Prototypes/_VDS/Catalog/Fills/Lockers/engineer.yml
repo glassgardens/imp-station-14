@@ -1,0 +1,16 @@
+#repurposed chemical locker for Refsdal
+- type: entity
+  id: LockerChemicalEngineerFilledHardsuit
+  suffix: Engineer, Filled, Hardsuit
+  parent: LockerChemistry
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      entity_storage: !type:AllSelector
+        children:
+        - !type:NestedSelector
+          tableId: FillLockerEngineer
+        - !type:NestedSelector
+          tableId: FillEngineerHardsuit
+  - type: AccessReader
+    access: [ [ "Engineering" ] ]

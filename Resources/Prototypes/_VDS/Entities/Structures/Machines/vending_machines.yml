@@ -1,0 +1,25 @@
+- type: entity
+  parent: VendingMachineChemicals
+  id: VendingMachineChemicalsInterdyneFake
+  name: Iiiicidvioe ChemVend
+  description: Someone's scratched out the logo. # DeltaV: Add chemvend part ; imp caps fix
+  components:
+  - type: VendingMachine
+    pack: ChemVendInventory
+    offState: off
+    brokenState: broken
+    normalState: normal
+    denyState: deny
+    ejectDelay: 2
+    soundVend: /Audio/_Impstation/Machines/vending_drop.ogg #imp
+  - type: Sprite # imp
+    sprite: _Impstation/Structures/Machines/VendingMachines/interdynechemdispenser.rsi
+    layers:
+    - state: "off"
+      map: ["enum.VendingMachineVisualLayers.Base"]
+    - state: "off"
+      map: ["enum.VendingMachineVisualLayers.BaseUnshaded"]
+    - state: panel
+      map: ["enum.WiresVisualLayers.MaintenancePanel"]
+  - type: AccessReader
+    access: [["Chemistry"]]

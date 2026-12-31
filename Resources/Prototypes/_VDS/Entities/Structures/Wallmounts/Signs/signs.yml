@@ -1,0 +1,9 @@
+- type: entity
+  parent: BaseSign
+  id: SignRNDEvac
+  name: research and development sign
+  description: The paint is flaking off.
+  components:
+  - type: Sprite
+    sprite: _VDS/Structures/Wallmounts/signs.rsi
+    state: rndevac

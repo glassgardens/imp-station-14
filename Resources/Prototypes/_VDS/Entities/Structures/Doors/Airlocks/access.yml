@@ -1,0 +1,17 @@
+- type: entity
+  parent: AirlockSyndicateGlass
+  id: AirlockSyndicateMaintGlassLocked
+  suffix: Maintenance, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ DoorElectronicsMaintenance ]
+
+- type: entity
+  parent: AirlockSyndicate
+  id: AirlockSyndicateMaintLocked
+  suffix: Maintenance, Locked
+  components:
+  - type: ContainerFill
+    containers:
+      board: [ DoorElectronicsMaintenance ]
